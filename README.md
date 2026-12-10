@@ -246,3 +246,6 @@ GitHub: https://github.com/nandaniyadav261
 
 \*\*LeadIQ – Turning Customer Data into Intelligent Lead Prioritization.\*\*
 
+## Dashboard Preview
+
+![LeadIQ Dashboard](Screenshot/dashboard.png)
